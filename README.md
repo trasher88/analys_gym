@@ -6,7 +6,7 @@
 ![NumPy](https://img.shields.io/badge/NumPy-1.24-orange?logo=numpy&logoColor=yellow)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-3.7-red?logo=matplotlib)
 ![Seaborn](https://img.shields.io/badge/Seaborn-0.12-lightblue)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-green?logo=scikit-learn&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.3-darkgreen?logo=scikit-learn&logoColor=white)
 
 ## Структура проекта:
 1. Загрузка и предварительный анализ данных
